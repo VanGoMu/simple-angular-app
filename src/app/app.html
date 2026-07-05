@@ -1,0 +1,27 @@
+<main class="shell">
+  <section class="hero">
+    <p class="eyebrow">Angular base app</p>
+    <h1>{{ title() }}</h1>
+    <p class="lede">
+      Scaffold generado con Angular CLI, listo para evolucionar y empaquetado en Docker sin
+      builds locales.
+    </p>
+
+    <div class="cards">
+      <article>
+        <span>Standalone</span>
+        <p>Arquitectura base moderna con componentes standalone y routing preparado.</p>
+      </article>
+      <article>
+        <span>SSR ready</span>
+        <p>Configurado para renderizado en servidor y ejecución en el puerto 4000.</p>
+      </article>
+      <article>
+        <span>Docker first</span>
+        <p>La imagen instala dependencias, construye y arranca la app dentro del contenedor.</p>
+      </article>
+    </div>
+  </section>
+
+  <router-outlet />
+</main>
